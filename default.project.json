@@ -1,0 +1,46 @@
+{
+  "name": "roblox-esp-teleport",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Shared": {
+        "$path": "src/shared"
+      },
+      "Client": {
+        "$path": "src/client"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "StarterGui": {
+      "$className": "StarterGui",
+      "ESP_UI": {
+        "$className": "ScreenGui",
+        "ResetOnSpawn": false
+      }
+    },
+    "StarterPack": {
+      "$className": "StarterPack"
+    },
+    "SoundService": {
+      "$className": "SoundService"
+    },
+    "Chat": {
+      "$className": "Chat"
+    },
+    "Workspace": {
+      "$className": "Workspace"
+    },
+    "Lighting": {
+      "$className": "Lighting"
+    },
+    "Teams": {
+      "$className": "Teams"
+    }
+  }
+}

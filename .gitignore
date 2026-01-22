@@ -1,0 +1,17 @@
+# Rojo
+.rojo/
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+# VS Code
+.vscode/
+
+# Node (if applicable)
+node_modules/
+package-lock.json
+
+# OS files
+.DS_Store
+Thumbs.db
